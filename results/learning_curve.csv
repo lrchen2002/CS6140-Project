@@ -1,0 +1,19 @@
+fraction,train_size,model,macro_f1
+0.05,283,Keyword rules (baseline),0.6154
+0.05,283,Logistic Regression,0.3067
+0.05,283,Hybrid: LogReg + rule features,0.6054
+0.1,566,Keyword rules (baseline),0.6154
+0.1,566,Logistic Regression,0.3402
+0.1,566,Hybrid: LogReg + rule features,0.6174
+0.2,1133,Keyword rules (baseline),0.6154
+0.2,1133,Logistic Regression,0.3355
+0.2,1133,Hybrid: LogReg + rule features,0.6177
+0.4,2266,Keyword rules (baseline),0.6154
+0.4,2266,Logistic Regression,0.3329
+0.4,2266,Hybrid: LogReg + rule features,0.6141
+0.7,3965,Keyword rules (baseline),0.6154
+0.7,3965,Logistic Regression,0.304
+0.7,3965,Hybrid: LogReg + rule features,0.6068
+1.0,5665,Keyword rules (baseline),0.6154
+1.0,5665,Logistic Regression,0.2913
+1.0,5665,Hybrid: LogReg + rule features,0.592

@@ -1,0 +1,5 @@
+features,macro_f1,macro_f1_sd,accuracy
+Word TF-IDF only,0.5807,0.118,0.6336
+Char n-grams only,0.5335,0.1184,0.6312
+Word + char,0.5437,0.1036,0.6384
+Word + char + amount/date,0.592,0.0883,0.6691
