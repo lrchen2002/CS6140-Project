@@ -1,4 +1,4 @@
-Classifying Bank Transactions from Raw Statement Text
+#Classifying Bank Transactions from Raw Statement Text
 
 CS6140 Machine Learning final project · Ruochen Li, Hao Wang
 
