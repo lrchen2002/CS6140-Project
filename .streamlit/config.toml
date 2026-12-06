@@ -1,0 +1,8 @@
+#Streamlit theme for the demo app. Place this file at  Project/.streamlit/config.toml
+[theme]
+base="light"
+primaryColor="#0F6B5F"
+backgroundColor="#F5F7F6"
+secondaryBackgroundColor="#EAF0ED"
+textColor="#1C2733"
+font="sans serif"
